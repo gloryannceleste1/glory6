@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glory WiFi Manager</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+      background: #f4f0ec;
+      color: #252b3d;
+    }
+
+    .container {
+      max-width: 430px;
+      margin: 45px auto;
+      padding: 28px;
+      background: #fbfaf8;
+      border-radius: 18px;
+      box-shadow: 0 5px 20px rgba(0,0,0,.08);
+    }
+
+    .logo {
+      width: 65px;
+      height: 65px;
+      margin: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 16px;
+      background: #d9d1e8;
+      color: #354568;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    h2 {
+      text-align: center;
+      color: #344773;
+    }
+
+    p {
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    label {
+      display: block;
+      margin-top: 18px;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    input {
+      width: 100%;
+      padding: 13px;
+      margin-top: 8px;
+      border: 1px solid #ddd8d2;
+      border-radius: 9px;
+      font-size: 15px;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 24px;
+      padding: 14px;
+      background: #344773;
+      color: white;
+      border: none;
+      border-radius: 9px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 12px;
+      background: #f4f0ec;
+      border-radius: 9px;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="logo">G</div>
+
+    <h2>Glory WiFi Manager</h2>
+
+    <p>Connect your ESP32 to your home WiFi network.</p>
+
+    <form action="/save-wifi" method="POST">
+
+      <label for="ssid">WiFi Name (SSID)</label>
+
+      <input
+        type="text"
+        id="ssid"
+        name="ssid"
+        placeholder="Enter WiFi name"
+        required
+      >
+
+      <label for="password">WiFi Password</label>
+
+      <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter WiFi password"
+      >
+
+      <button type="submit">
+        Save WiFi Settings
+      </button>
+
+    </form>
+
+    <div class="note">
+      After saving your WiFi settings, the ESP32 will restart
+      and connect to your selected WiFi network.
+
+      <br><br>
+
+      Note: The Glory ESP32 setup network does not require
+      a password. The password above is for your home WiFi.
+    </div>
+
+  </div>
+</body>
+</html>

@@ -1,0 +1,328 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 25px 15px;
+  background: #f4f0ec;
+  color: #252b3d;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+  width: 100%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 25px;
+}
+
+.logo {
+  width: 62px;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  background: #d9d1e8;
+  color: #354568;
+  font-size: 29px;
+  font-weight: bold;
+}
+
+.header-text h1 {
+  margin: 0;
+  color: #344773;
+  font-size: 25px;
+}
+
+.header-text p {
+  margin-top: 6px;
+  color: #77716e;
+  font-size: 14px;
+}
+
+.status {
+  padding: 13px 16px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.connected {
+  background: #e7f1e9;
+  color: #4f7559;
+}
+
+.disconnected {
+  background: #f4e6e6;
+  color: #8b5555;
+}
+
+.connecting {
+  background: #eeeaf5;
+  color: #5b5274;
+}
+
+.section {
+  padding: 23px;
+  margin-bottom: 23px;
+  border: 1px solid #e5dfd9;
+  border-radius: 16px;
+  background: #fbfaf8;
+  box-shadow: 0 3px 12px rgba(37,43,61,0.035);
+}
+
+.section h2 {
+  margin: 0;
+  color: #344773;
+  font-size: 19px;
+}
+
+.sensor-grid,
+.relay-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0,1fr));
+  gap: 18px;
+  margin-top: 18px;
+}
+
+.sensor-card {
+  padding: 23px 15px;
+  text-align: center;
+  border: 1px solid #e5dfd9;
+  border-radius: 13px;
+  background: white;
+}
+
+.sensor-icon {
+  font-size: 27px;
+}
+
+.sensor-card h3 {
+  color: #77716e;
+  font-size: 15px;
+}
+
+.sensor-value {
+  margin: 0;
+  color: #344773;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.section-heading,
+.history-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.section-note {
+  color: #77716e;
+  font-size: 13px;
+}
+
+select {
+  min-width: 150px;
+  max-width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd8d2;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+}
+
+.chart-container {
+  position: relative;
+  height: 430px;
+  margin-top: 22px;
+}
+
+.relay-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid #e5dfd9;
+  border-radius: 13px;
+  background: white;
+}
+
+.relay-card h3 {
+  margin: 0;
+  color: #344773;
+}
+
+.relay-description {
+  color: #89827e;
+  font-size: 13px;
+}
+
+.relay-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.relay-state {
+  min-width: 58px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.relay-state.on {
+  background: #e7f1e9;
+  color: #4f7559;
+}
+
+.relay-state.off {
+  background: #eee9e5;
+  color: #77716e;
+}
+
+.relay-button,
+.secondary-button,
+.main-button {
+  display: inline-block;
+  padding: 11px 17px;
+  border: 0;
+  border-radius: 8px;
+  background: #344773;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.relay-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.relay-button:hover,
+.secondary-button:hover,
+.main-button:hover {
+  background: #26375f;
+}
+
+.small-message {
+  margin-top: 14px;
+  color: #77716e;
+  font-size: 12px;
+}
+
+.history-heading {
+  margin-bottom: 0;
+}
+
+.history-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+#recordCount {
+  color: #77716e;
+  font-size: 13px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  border: 1px solid #eee9e5;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 13px 15px;
+  border-bottom: 1px solid #eee9e5;
+  text-align: center;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+th {
+  background: #2d3f69;
+  color: white;
+}
+
+.empty-row {
+  padding: 22px;
+  color: #89827e;
+}
+
+.wifi-section p {
+  color: #77716e;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.wifi-note {
+  font-size: 12px !important;
+}
+
+.hidden {
+  display: none;
+}
+
+footer {
+  padding: 15px 0;
+  color: #89827e;
+  font-size: 13px;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 18px;
+  }
+
+  .chart-container {
+    height: 350px;
+  }
+}
+
+@media (max-width: 450px) {
+  .sensor-grid,
+  .relay-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading,
+  .history-heading,
+  .history-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  select {
+    width: 100%;
+  }
+
+  .sensor-value {
+    font-size: 27px;
+  }
+}
